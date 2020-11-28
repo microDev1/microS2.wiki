@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/microDev1/microS2/master/docs/microS2-pin-fade.png)
