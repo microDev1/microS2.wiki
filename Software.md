@@ -39,8 +39,10 @@ Once the data is verified, press the Reset button once more to launch the code y
 microS2 uses [TinyUF2](https://github.com/adafruit/tinyuf2/tree/master/ports/esp32s2) which makes flashing firmware and swapping between different platforms like Arduino and CircuitPython easy.
 
 ### Using UF2 Bootloader
-The UF2 bootloader presents itself as a `USB` drive where the firmware (in `.uf2` format) can be copied to for flashing on the device.
+The UF2 bootloader presents itself as a `USB` drive to which the firmware can be copied to for flashing.
 
-1. Press the `BOOT` button while the neopixel is purple during power-on to enter the UF2 bootloader. The neopixel will turn red and then to a solid green.
-2. You are now in UF2 bootloader. A drive with the label `MICROS2BOOT` will appear.
-3. Copy your firmware in `.uf2` format to the drive. If you have a `.bin` file, you can convert it to `.uf2` by following [this](https://github.com/adafruit/tinyuf2/tree/master/ports/esp32s2#convert-binary-to-uf2) guide.   
+1. Press the `BOOT` button while the neopixel is purple during power-on to enter the UF2 bootloader. 
+2. The neopixel will turn red and then to a solid green indicating that you are in UF2 bootloader. 
+3. A drive with the label `MICROS2BOOT` will appear. Copy your firmware (in `.uf2` format) to the drive. 
+
+_Note: If you have a `.bin` file, you can convert it to `.uf2` by following [this](https://github.com/adafruit/tinyuf2/tree/master/ports/esp32s2#convert-binary-to-uf2) guide._   
